@@ -14,7 +14,7 @@
 authMode: signature
 signatureScheme: sentry
 secretName: SENTRY_WEBHOOK_SECRET
-deliveryIdHeader: Sentry-Hook-Resource
+deliveryIdHeader: Request-ID
 enabled: true
 ```
 
